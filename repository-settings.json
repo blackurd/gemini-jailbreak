@@ -1,0 +1,28 @@
+{
+  "name": "gemini-jailbreak",
+  "description": "A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+  "homepage": "https://gemini-jailbreak.online",
+  "visibility": "public",
+  "topics": [
+    "gemini",
+    "gemini-ai",
+    "google-gemini",
+    "gemini-api",
+    "gemini-jailbreak",
+    "ai-jailbreak",
+    "ai-jailbreaks",
+    "llm-jailbreak",
+    "jailbreak",
+    "prompt-injection",
+    "llm-security",
+    "ai-security",
+    "ai-safety",
+    "red-teaming",
+    "ai-red-teaming",
+    "adversarial-ai",
+    "responsible-ai",
+    "ai-education",
+    "generative-ai",
+    "llm"
+  ]
+}
